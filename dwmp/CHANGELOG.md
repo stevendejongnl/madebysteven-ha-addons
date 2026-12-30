@@ -1,5 +1,11 @@
 # Dude, Where's My Package? — Changelog
 
+## [dwmp-v2.60.0](https://github.com/stevendejongnl/madebysteven-ha-addons/compare/dwmp-v2.59.2...dwmp-v2.60.0) (2026-12-30)
+
+### Features
+
+* **dwmp:** bump upstream image to v1.77.0 ([#155](https://github.com/stevendejongnl/madebysteven-ha-addons/issues/155)) ([a228324](https://github.com/stevendejongnl/madebysteven-ha-addons/commit/a2283246c0075891d0ffa71ed1ab8e74709d3683))
+
 ## [dwmp-v2.59.2](https://github.com/stevendejongnl/madebysteven-ha-addons/compare/dwmp-v2.59.1...dwmp-v2.59.2) (2026-12-22)
 
 ### Bug Fixes
